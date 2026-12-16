@@ -1,0 +1,44 @@
+name: Generate Animated Profile Cards
+
+on:
+  push:
+    paths:
+      - 'profile/**'
+      - 'README.md'
+      - 'package.json'
+      - '.github/workflows/profile-cards.yml'
+  workflow_dispatch:
+  schedule:
+    - cron: '0 0 * * *'
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Download repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Install packages
+        run: npm install
+
+      - name: Generate profile cards
+        run: npm run build
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Save generated cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md profile/cards
+          git diff --cached --quiet || git commit -m "Generate animated profile cards"
+          git push
