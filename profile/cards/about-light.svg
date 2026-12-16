@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300">
+  <defs>
+    <style>
+      @keyframes pop {
+        0%,8% { opacity:0; transform:scale(.3) }
+        35%,88% { opacity:1; transform:scale(1) }
+        96%,100% { opacity:0; transform:scale(.3) }
+      }
+      @keyframes sweep {
+        0%,12% { opacity:0; transform:translateX(-100px) }
+        35%,85% { opacity:.6; transform:translateX(900px) }
+        100% { opacity:0; transform:translateX(1000px) }
+      }
+      .sq {
+        transform-box:fill-box;
+        transform-origin:center;
+        animation:pop 12s ease-in-out infinite;
+      }
+      .sweep { animation:sweep 12s ease-in-out infinite; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" rx="18" fill="#FBF3EC" stroke="#EAD3CC"/>
+  
+    <text x="38" y="42" fill="#E1141A"
+      font-family="monospace" font-size="21">
+      ■ about git log --graph
+    </text>
+
+    <path d="M52 65 V260" stroke="#E1141A" stroke-width="4"/>
+
+    
+    <text x="74" y="92" fill="#7A5E5A"
+      font-family="monospace" font-size="16">
+      1c2b3
+    </text>
+
+    <text x="210" y="92" fill="#1E0B0C"
+      font-family="monospace" font-size="17">
+      (HEAD → main) building IT-Adda, a student community platform
+    </text>
+
+    <text x="1190" y="92" text-anchor="end"
+      fill="#7A5E5A" font-family="monospace" font-size="15">
+      now
+    </text>
+  
+    <text x="74" y="146" fill="#7A5E5A"
+      font-family="monospace" font-size="16">
+      2c3b4
+    </text>
+
+    <text x="210" y="146" fill="#1E0B0C"
+      font-family="monospace" font-size="17">
+      exploring AI-assisted app development and web technologies
+    </text>
+
+    <text x="1190" y="146" text-anchor="end"
+      fill="#7A5E5A" font-family="monospace" font-size="15">
+      this week
+    </text>
+  
+    <text x="74" y="200" fill="#7A5E5A"
+      font-family="monospace" font-size="16">
+      3c4b5
+    </text>
+
+    <text x="210" y="200" fill="#1E0B0C"
+      font-family="monospace" font-size="17">
+      building DeskBot with Arduino and ESP32 concepts
+    </text>
+
+    <text x="1190" y="200" text-anchor="end"
+      fill="#7A5E5A" font-family="monospace" font-size="15">
+      recently
+    </text>
+  
+    <text x="74" y="254" fill="#7A5E5A"
+      font-family="monospace" font-size="16">
+      4c5b6
+    </text>
+
+    <text x="210" y="254" fill="#1E0B0C"
+      font-family="monospace" font-size="17">
+      started my engineering journey in Information Technology
+    </text>
+
+    <text x="1190" y="254" text-anchor="end"
+      fill="#7A5E5A" font-family="monospace" font-size="15">
+      2026
+    </text>
+  
+
+    <circle cx="52" cy="86" r="8" fill="#E1141A"/><circle cx="52" cy="140" r="8" fill="#E1141A"/><circle cx="52" cy="194" r="8" fill="#E1141A"/><circle cx="52" cy="248" r="8" fill="#E1141A"/>
+    
+  </svg>

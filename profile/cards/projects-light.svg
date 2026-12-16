@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="355" viewBox="0 0 1280 355">
+  <defs>
+    <style>
+      @keyframes pop {
+        0%,8% { opacity:0; transform:scale(.3) }
+        35%,88% { opacity:1; transform:scale(1) }
+        96%,100% { opacity:0; transform:scale(.3) }
+      }
+      @keyframes sweep {
+        0%,12% { opacity:0; transform:translateX(-100px) }
+        35%,85% { opacity:.6; transform:translateX(900px) }
+        100% { opacity:0; transform:translateX(1000px) }
+      }
+      .sq {
+        transform-box:fill-box;
+        transform-origin:center;
+        
+      }
+      .sweep { animation:sweep 12s ease-in-out infinite; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" rx="18" fill="#FBF3EC" stroke="#EAD3CC"/>
+  
+    <text x="25" y="35" fill="#E1141A"
+      font-family="monospace" font-size="20">
+      ■ projects
+    </text>
+  
+      <a href="https://itadda.vercel.app/">
+        <rect x="20" y="55" width="600" height="125"
+          rx="14" fill="#F1E2DD" stroke="#EAD3CC"/>
+
+        <text x="45" y="95"
+          font-family="monospace" font-size="21"
+          fill="#1E0B0C">
+          IT-Adda
+        </text>
+
+        <text x="45" y="125"
+          font-family="monospace" font-size="15"
+          fill="#7A5E5A">
+          Student community platform for batches, resources and campus interac
+        </text>
+
+        <text x="45" y="155"
+          font-family="monospace" font-size="14"
+          fill="#E1141A">
+          JavaScript · Web App / Community
+        </text>
+      </a>
+    
+      <a href="https://drive.google.com/drive/folders/1Hi91a1wOdd8oEnpUyeggyDLLvwXlnAff">
+        <rect x="650" y="55" width="600" height="125"
+          rx="14" fill="#F1E2DD" stroke="#EAD3CC"/>
+
+        <text x="675" y="95"
+          font-family="monospace" font-size="21"
+          fill="#1E0B0C">
+          DeskBot
+        </text>
+
+        <text x="675" y="125"
+          font-family="monospace" font-size="15"
+          fill="#7A5E5A">
+          Desktop companion concept built around microcontrollers and an OLED 
+        </text>
+
+        <text x="675" y="155"
+          font-family="monospace" font-size="14"
+          fill="#E1141A">
+          Arduino / C++ · IoT / Embedded
+        </text>
+      </a>
+    
+      <a href="https://github.com/priyanshugupta0101">
+        <rect x="20" y="200" width="600" height="125"
+          rx="14" fill="#F1E2DD" stroke="#EAD3CC"/>
+
+        <text x="45" y="240"
+          font-family="monospace" font-size="21"
+          fill="#1E0B0C">
+          Local Business E-commerce
+        </text>
+
+        <text x="45" y="270"
+          font-family="monospace" font-size="15"
+          fill="#7A5E5A">
+          E-commerce website work for local businesses.
+        </text>
+
+        <text x="45" y="300"
+          font-family="monospace" font-size="14"
+          fill="#E1141A">
+          Web · E-commerce / Web Dev
+        </text>
+      </a>
+    
+      <a href="https://github.com/priyanshugupta0101?tab=repositories">
+        <rect x="650" y="200" width="600" height="125"
+          rx="14" fill="#F1E2DD" stroke="#EAD3CC"/>
+
+        <text x="675" y="240"
+          font-family="monospace" font-size="21"
+          fill="#1E0B0C">
+          More Projects
+        </text>
+
+        <text x="675" y="270"
+          font-family="monospace" font-size="15"
+          fill="#7A5E5A">
+          Explore my public repositories and experiments.
+        </text>
+
+        <text x="675" y="300"
+          font-family="monospace" font-size="14"
+          fill="#E1141A">
+          Various · Projects / Learning
+        </text>
+      </a>
+    
+  </svg>

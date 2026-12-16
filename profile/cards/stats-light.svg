@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="180" viewBox="0 0 630 180">
+  <defs>
+    <style>
+      @keyframes pop {
+        0%,8% { opacity:0; transform:scale(.3) }
+        35%,88% { opacity:1; transform:scale(1) }
+        96%,100% { opacity:0; transform:scale(.3) }
+      }
+      @keyframes sweep {
+        0%,12% { opacity:0; transform:translateX(-100px) }
+        35%,85% { opacity:.6; transform:translateX(900px) }
+        100% { opacity:0; transform:translateX(1000px) }
+      }
+      .sq {
+        transform-box:fill-box;
+        transform-origin:center;
+        animation:pop 12s ease-in-out infinite;
+      }
+      .sweep { animation:sweep 12s ease-in-out infinite; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" rx="18" fill="#FBF3EC" stroke="#EAD3CC"/>
+  
+    <text x="28" y="40" fill="#E1141A"
+      font-family="monospace" font-size="20">
+      ■ github stats
+    </text>
+  
+      <rect x="25" y="51.331538784720976" width="82"
+        height="78.66846121527902" rx="5" fill="#E1141A"/>
+
+      <text x="66" y="40.331538784720976"
+        text-anchor="middle" font-family="monospace"
+        font-size="20" fill="#1E0B0C">
+        55
+      </text>
+
+      <text x="66" y="155"
+        text-anchor="middle" font-family="monospace"
+        font-size="14" fill="#7A5E5A">
+        Commits
+      </text>
+    
+      <rect x="145" y="91.97058819935845" width="82"
+        height="38.029411800641554" rx="5" fill="#E1141A"/>
+
+      <text x="186" y="80.97058819935845"
+        text-anchor="middle" font-family="monospace"
+        font-size="20" fill="#1E0B0C">
+        6
+      </text>
+
+      <text x="186" y="155"
+        text-anchor="middle" font-family="monospace"
+        font-size="14" fill="#7A5E5A">
+        PRs
+      </text>
+    
+      <rect x="265" y="118" width="82"
+        height="12" rx="5" fill="#E1141A"/>
+
+      <text x="306" y="107"
+        text-anchor="middle" font-family="monospace"
+        font-size="20" fill="#1E0B0C">
+        0
+      </text>
+
+      <text x="306" y="155"
+        text-anchor="middle" font-family="monospace"
+        font-size="14" fill="#7A5E5A">
+        Issues
+      </text>
+    
+      <rect x="385" y="116.45365019512084" width="82"
+        height="13.546349804879155" rx="5" fill="#E1141A"/>
+
+      <text x="426" y="105.45365019512084"
+        text-anchor="middle" font-family="monospace"
+        font-size="20" fill="#1E0B0C">
+        1
+      </text>
+
+      <text x="426" y="155"
+        text-anchor="middle" font-family="monospace"
+        font-size="14" fill="#7A5E5A">
+        Stars
+      </text>
+    
+      <rect x="505" y="98.54634980487916" width="82"
+        height="31.453650195120847" rx="5" fill="#E1141A"/>
+
+      <text x="546" y="87.54634980487916"
+        text-anchor="middle" font-family="monospace"
+        font-size="20" fill="#1E0B0C">
+        4
+      </text>
+
+      <text x="546" y="155"
+        text-anchor="middle" font-family="monospace"
+        font-size="14" fill="#7A5E5A">
+        Repos
+      </text>
+    
+  </svg>
