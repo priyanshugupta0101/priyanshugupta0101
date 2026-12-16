@@ -1,0 +1,8 @@
+{
+  "name": "priyanshu-github-profile-cards",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {"render": "node profile/render.mjs", "fetch": "node profile/fetch.mjs", "build": "npm run fetch && npm run render"},
+  "dependencies": {"sharp": "0.34.5", "simple-icons": "15.15.0", "subset-font": "2.4.0"}
+}
