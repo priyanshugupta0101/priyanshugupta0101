@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import sharp from 'sharp';
-import { siGithub, siInstagram, siLinkedin, siJavascript, siPython, siCplusplus, siC, siArduino, siHtml5, siCss3 } from 'simple-icons';
+import { siGithub, siInstagram, siLinkedin, siJavascript, siPython, siCplusplus, siC, siArduino, siHtml5, siCss } from 'simple-icons';
 const cfg=JSON.parse(fs.readFileSync('profile/config.json','utf8'));
 const statsPath='profile/data/github.json';
 const stats=fs.existsSync(statsPath)?JSON.parse(fs.readFileSync(statsPath,'utf8')):{sample:true,commits:128,pullRequests:8,issues:5,stars:24,repos:8,totalContributions:320,days:[],languages:{C:28,'C++':24,JavaScript:20,Python:18,HTML:10}};
