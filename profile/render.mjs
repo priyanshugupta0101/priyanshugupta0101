@@ -381,55 +381,194 @@ function statsCard(c) {
 }
 
 // PROGRAMMING LANGUAGES CARD
+// PROGRAMMING LANGUAGES CARD — REAL REPOSITORY DATA
 function languages(c) {
-  const entries = Object.entries(stats.languages || {}).slice(0, 5);
+  const entries = Object.entries(stats.languages || {})
+    .map(([name, value]) => [name, Number(value)])
+    .filter(([, value]) => Number.isFinite(value) && value > 0)
+    .sort((a, b) => b[1] - a[1])
+    .slice(0, 5);
+
+  const languageColors = {
+    JavaScript: '#F1E05A',
+    TypeScript: '#3178C6',
+    Python: '#3572A5',
+    Java: '#B07219',
+    'C++': '#F34B7D',
+    C: '#555555',
+    HTML: '#E34C26',
+    CSS: '#563D7C',
+    Shell: '#89E051',
+    Go: '#00ADD8',
+    Rust: '#DEA584',
+    PHP: '#4F5D95',
+    Ruby: '#701516',
+    Dart: '#00B4AB',
+    Kotlin: '#A97BFF',
+    Swift: '#F05138'
+  };
+
+  const colorFor = name => languageColors[name] || c.red;
+  const totalShown = entries.reduce((sum, [, value]) => sum + value, 0);
+  let barX = 28;
 
   let out = `
     <text x="25" y="38" fill="${c.red}"
       font-family="monospace" font-size="20">
-      ■ languages${stats.sample ? ' · Sample data' : ''}
+      ■ repository languages${stats.sample ? ' · Sample data' : ''}
     </text>
-
-    ${squares(25, 55, 10, 10, 15, 4, c, 4)}
   `;
 
-  entries.forEach(([n, v], i) => {
-    out += `
-      <text x="230" y="${75 + i * 32}"
-        font-family="monospace" font-size="15"
-        fill="${c.text}">
-        ${esc(n)} ${v}%
-      </text>
-    `;
-  });
+  if (!entries.length || stats.sample) {
+    out += `<text x="28" y="105" fill="${c.muted}"
+      font-family="monospace" font-size="16">
+      Waiting for real GitHub language data
+    </text>`;
+  } else {
+    for (const [name, value] of entries) {
+      const width = 570 * value / totalShown;
+      out += `<rect x="${barX}" y="57" width="${width}" height="17"
+        fill="${colorFor(name)}"/>`;
+      barX += width;
+    }
 
-  return svg(630, 250, out, c);
+    entries.forEach(([name, value], i) => {
+      const y = 105 + i * 29;
+
+      out += `
+        <rect x="28" y="${y - 12}" width="12" height="12" rx="2"
+          fill="${colorFor(name)}"/>
+        <text x="50" y="${y}" font-family="monospace"
+          font-size="15" fill="${c.text}">${esc(name)}</text>
+        <rect x="190" y="${y - 10}" width="300" height="9" rx="4"
+          fill="${c.empty}"/>
+        <rect x="190" y="${y - 10}" width="${300 * value / 100}" height="9" rx="4"
+          fill="${colorFor(name)}"/>
+        <text x="575" y="${y}" text-anchor="end"
+          font-family="monospace" font-size="15"
+          fill="${c.text}">${Number(value.toFixed(1))}%</text>
+      `;
+    });
+  }
+
+  return svg(630, 250, out, c, false);
 }
 
 // CONTRIBUTION STREAK CARD
+// Calculate consecutive contribution days from GitHub's actual calendar.
+function contributionStreaks(days) {
+  const ordered = [...(days || [])].sort((a, b) =>
+    a.date.localeCompare(b.date)
+  );
+
+  if (!ordered.length) return { current: 0, longest: 0 };
+
+  let longest = 0;
+  let run = 0;
+
+  for (const day of ordered) {
+    if (Number(day.contributionCount) > 0) {
+      run++;
+      longest = Math.max(longest, run);
+    } else {
+      run = 0;
+    }
+  }
+
+  let index = ordered.length - 1;
+
+  if (Number(ordered[index].contributionCount) === 0) {
+    index--;
+  }
+
+  let current = 0;
+
+  while (index >= 0 && Number(ordered[index].contributionCount) > 0) {
+    current++;
+    index--;
+  }
+
+  return { current, longest };
+}
+
+// CONTRIBUTION CALENDAR — REAL GITHUB DATA
 function streak(c) {
+  const days = [...(stats.days || [])].sort((a, b) =>
+    a.date.localeCompare(b.date)
+  );
+
+  const streakInfo = contributionStreaks(days);
+  const cell = 12;
+  const gap = 4;
+  const startX = 280;
+  const startY = 66;
+  let heatmap = '';
+
+  if (days.length) {
+    const firstDate = new Date(days[0].date + 'T00:00:00Z');
+    const firstSunday = new Date(firstDate);
+
+    firstSunday.setUTCDate(
+      firstSunday.getUTCDate() - firstSunday.getUTCDay()
+    );
+
+    for (const day of days) {
+      const date = new Date(day.date + 'T00:00:00Z');
+
+      const week = Math.floor(
+        (date - firstSunday) / (7 * 24 * 60 * 60 * 1000)
+      );
+
+      const weekday = date.getUTCDay();
+      const count = Number(day.contributionCount) || 0;
+
+      const fill = count === 0 ? c.empty :
+        count <= 3 ? c.mid :
+        count <= 6 ? c.hot :
+        count <= 9 ? c.red : c.deep;
+
+      heatmap += `
+        <rect x="${startX + week * (cell + gap)}"
+          y="${startY + weekday * (cell + gap)}"
+          width="${cell}" height="${cell}" rx="2" fill="${fill}">
+          <title>${esc(day.date)}: ${count} contributions</title>
+        </rect>`;
+    }
+  } else {
+    heatmap = `<text x="${startX}" y="105" fill="${c.muted}"
+      font-family="monospace" font-size="16">
+      No contribution calendar data yet
+    </text>`;
+  }
+
   return svg(
     1280,
     190,
     `
     <text x="30" y="42" fill="${c.red}"
       font-family="monospace" font-size="21">
-      🔥 contribution streak${stats.sample ? ' · Sample data' : ''}
+      ■ contribution activity${stats.sample ? ' · Sample data' : ''}
     </text>
 
     <text x="35" y="105" fill="${c.text}"
-      font-size="48" font-family="monospace">
-      ${stats.totalContributions}
+      font-size="42" font-family="monospace">
+      ${Number(stats.totalContributions || 0).toLocaleString()}
     </text>
 
-    <text x="35" y="135" fill="${c.muted}"
-      font-family="monospace" font-size="15">
-      contributions
+    <text x="35" y="132" fill="${c.muted}"
+      font-family="monospace" font-size="14">
+      contributions in the displayed period
     </text>
 
-    ${squares(280, 55, 52, 7, 13, 4, c, 7)}
+    <text x="35" y="163" fill="${c.text}"
+      font-family="monospace" font-size="14">
+      Current streak: ${streakInfo.current} days · Longest: ${streakInfo.longest} days
+    </text>
+
+    ${heatmap}
     `,
-    c
+    c,
+    false
   );
 }
 
