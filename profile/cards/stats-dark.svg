@@ -26,13 +26,13 @@
       ■ github stats
     </text>
   
-      <rect x="25" y="41.84313734555079" width="82"
-        height="88.15686265444921" rx="5" fill="#E1141A"/>
+      <rect x="25" y="39.61299227071372" width="82"
+        height="90.38700772928628" rx="5" fill="#E1141A"/>
 
-      <text x="66" y="30.843137345550787"
+      <text x="66" y="28.61299227071372"
         text-anchor="middle" font-family="monospace"
         font-size="20" fill="#FBF3EC">
-        90
+        101
       </text>
 
       <text x="66" y="155"
@@ -41,13 +41,13 @@
         Commits
       </text>
     
-      <rect x="145" y="89.36095058536253" width="82"
-        height="40.63904941463746" rx="5" fill="#E1141A"/>
+      <rect x="145" y="85" width="82"
+        height="45" rx="5" fill="#E1141A"/>
 
-      <text x="186" y="78.36095058536253"
+      <text x="186" y="74"
         text-anchor="middle" font-family="monospace"
         font-size="20" fill="#FBF3EC">
-        7
+        9
       </text>
 
       <text x="186" y="155"
