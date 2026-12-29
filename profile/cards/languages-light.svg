@@ -25,11 +25,11 @@
       font-family="monospace" font-size="20">
       ■ repository languages
     </text>
-  <rect x="28" y="57" width="533.5564435564436" height="17"
-        fill="#3178C6"/><rect x="561.5564435564436" y="57" width="15.944055944055945" height="17"
-        fill="#563D7C"/><rect x="577.5004995004995" y="57" width="15.944055944055945" height="17"
-        fill="#F1E05A"/><rect x="593.4445554445554" y="57" width="2.8471528471528473" height="17"
-        fill="#E34C26"/><rect x="596.2917082917082" y="57" width="1.7082917082917084" height="17"
+  <rect x="28" y="57" width="534.6246246246246" height="17"
+        fill="#3178C6"/><rect x="562.6246246246246" y="57" width="17.117117117117115" height="17"
+        fill="#563D7C"/><rect x="579.7417417417417" y="57" width="14.264264264264263" height="17"
+        fill="#F1E05A"/><rect x="594.006006006006" y="57" width="2.8528528528528527" height="17"
+        fill="#E34C26"/><rect x="596.8588588588589" y="57" width="1.1411411411411412" height="17"
         fill="#3572A5"/>
         <rect x="28" y="93" width="12" height="12" rx="2"
           fill="#3178C6"/>
@@ -49,11 +49,11 @@
           font-size="15" fill="#1E0B0C">CSS</text>
         <rect x="190" y="124" width="300" height="9" rx="4"
           fill="#F1E2DD"/>
-        <rect x="190" y="124" width="8.4" height="9" rx="4"
+        <rect x="190" y="124" width="9" height="9" rx="4"
           fill="#563D7C"/>
         <text x="575" y="134" text-anchor="end"
           font-family="monospace" font-size="15"
-          fill="#1E0B0C">2.8%</text>
+          fill="#1E0B0C">3%</text>
       
         <rect x="28" y="151" width="12" height="12" rx="2"
           fill="#F1E05A"/>
@@ -61,11 +61,11 @@
           font-size="15" fill="#1E0B0C">JavaScript</text>
         <rect x="190" y="153" width="300" height="9" rx="4"
           fill="#F1E2DD"/>
-        <rect x="190" y="153" width="8.4" height="9" rx="4"
+        <rect x="190" y="153" width="7.5" height="9" rx="4"
           fill="#F1E05A"/>
         <text x="575" y="163" text-anchor="end"
           font-family="monospace" font-size="15"
-          fill="#1E0B0C">2.8%</text>
+          fill="#1E0B0C">2.5%</text>
       
         <rect x="28" y="180" width="12" height="12" rx="2"
           fill="#E34C26"/>
@@ -85,10 +85,10 @@
           font-size="15" fill="#1E0B0C">Python</text>
         <rect x="190" y="211" width="300" height="9" rx="4"
           fill="#F1E2DD"/>
-        <rect x="190" y="211" width="0.9" height="9" rx="4"
+        <rect x="190" y="211" width="0.6" height="9" rx="4"
           fill="#3572A5"/>
         <text x="575" y="221" text-anchor="end"
           font-family="monospace" font-size="15"
-          fill="#1E0B0C">0.3%</text>
+          fill="#1E0B0C">0.2%</text>
       
   </svg>

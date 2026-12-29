@@ -28,7 +28,7 @@
 
     <text x="35" y="105" fill="#FBF3EC"
       font-size="42" font-family="monospace">
-      151
+      174
     </text>
 
     <text x="35" y="132" fill="#A98F8B"
@@ -38,7 +38,7 @@
 
     <text x="35" y="163" fill="#FBF3EC"
       font-family="monospace" font-size="14">
-      Current streak: 5 days · Longest: 5 days
+      Current streak: 7 days · Longest: 7 days
     </text>
 
     
@@ -1869,8 +1869,13 @@
         </rect>
         <rect x="1112"
           y="82"
-          width="12" height="12" rx="2" fill="#24100F">
-          <title>2026-12-28: 0 contributions</title>
+          width="12" height="12" rx="2" fill="#FF5A5E">
+          <title>2026-12-28: 21 contributions</title>
+        </rect>
+        <rect x="1112"
+          y="98"
+          width="12" height="12" rx="2" fill="#5A0D12">
+          <title>2026-12-29: 2 contributions</title>
         </rect>
     
   </svg>
