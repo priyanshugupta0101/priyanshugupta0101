@@ -28,7 +28,7 @@
 
     <text x="35" y="105" fill="#1E0B0C"
       font-size="42" font-family="monospace">
-      174
+      186
     </text>
 
     <text x="35" y="132" fill="#7A5E5A"
@@ -1874,8 +1874,13 @@
         </rect>
         <rect x="1112"
           y="98"
-          width="12" height="12" rx="2" fill="#F7C6BF">
-          <title>2026-12-29: 2 contributions</title>
+          width="12" height="12" rx="2" fill="#9A0B10">
+          <title>2026-12-29: 14 contributions</title>
+        </rect>
+        <rect x="1112"
+          y="114"
+          width="12" height="12" rx="2" fill="#F1E2DD">
+          <title>2026-12-30: 0 contributions</title>
         </rect>
     
   </svg>
