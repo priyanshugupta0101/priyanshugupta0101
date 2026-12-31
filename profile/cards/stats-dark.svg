@@ -26,13 +26,13 @@
       ■ github stats
     </text>
   
-      <rect x="25" y="30.213222510374223" width="82"
-        height="99.78677748962578" rx="5" fill="#E1141A"/>
+      <rect x="25" y="27.871917510193754" width="82"
+        height="102.12808248980625" rx="5" fill="#E1141A"/>
 
-      <text x="66" y="19.213222510374223"
+      <text x="66" y="16.871917510193754"
         text-anchor="middle" font-family="monospace"
         font-size="20" fill="#FBF3EC">
-        164
+        185
       </text>
 
       <text x="66" y="155"
@@ -86,13 +86,13 @@
         Stars
       </text>
     
-      <rect x="505" y="83.13732916787987" width="82"
-        height="46.86267083212012" rx="5" fill="#E1141A"/>
+      <rect x="505" y="79.87254914619234" width="82"
+        height="50.12745085380765" rx="5" fill="#E1141A"/>
 
-      <text x="546" y="72.13732916787987"
+      <text x="546" y="68.87254914619234"
         text-anchor="middle" font-family="monospace"
         font-size="20" fill="#FBF3EC">
-        10
+        12
       </text>
 
       <text x="546" y="155"
