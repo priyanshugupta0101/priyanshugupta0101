@@ -25,11 +25,11 @@
       font-family="monospace" font-size="20">
       ■ repository languages
     </text>
-  <rect x="28" y="57" width="536.37" height="17"
-        fill="#3178C6"/><rect x="564.37" y="57" width="16.53" height="17"
-        fill="#563D7C"/><rect x="580.9" y="57" width="12.54" height="17"
-        fill="#F1E05A"/><rect x="593.4399999999999" y="57" width="3.42" height="17"
-        fill="#E34C26"/><rect x="596.8599999999999" y="57" width="1.14" height="17"
+  <rect x="28" y="57" width="536.9069069069069" height="17"
+        fill="#3178C6"/><rect x="564.9069069069069" y="57" width="15.975975975975977" height="17"
+        fill="#563D7C"/><rect x="580.8828828828829" y="57" width="12.552552552552553" height="17"
+        fill="#F1E05A"/><rect x="593.4354354354355" y="57" width="3.4234234234234235" height="17"
+        fill="#E34C26"/><rect x="596.8588588588589" y="57" width="1.1411411411411412" height="17"
         fill="#3572A5"/>
         <rect x="28" y="93" width="12" height="12" rx="2"
           fill="#3178C6"/>
@@ -49,11 +49,11 @@
           font-size="15" fill="#FBF3EC">CSS</text>
         <rect x="190" y="124" width="300" height="9" rx="4"
           fill="#24100F"/>
-        <rect x="190" y="124" width="8.7" height="9" rx="4"
+        <rect x="190" y="124" width="8.4" height="9" rx="4"
           fill="#563D7C"/>
         <text x="575" y="134" text-anchor="end"
           font-family="monospace" font-size="15"
-          fill="#FBF3EC">2.9%</text>
+          fill="#FBF3EC">2.8%</text>
       
         <rect x="28" y="151" width="12" height="12" rx="2"
           fill="#F1E05A"/>
